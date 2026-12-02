@@ -113,7 +113,7 @@ I look forward to building on this experience through continuous learning and pr
 
 ---
 
-A HEARTFELT APPRECIATION ❤️
+## A HEARTFELT APPRECIATION ❤️
 
 I sincerely appreciate the 3MTT programme for providing me with this opportunity to learn, grow and develop practical technology skills.
 
@@ -130,4 +130,5 @@ I do not take your contributions for granted. Thank you all for being part of my
 ---
 
 Author: Melisa Adoro David
+
 Programme: 3MTT Data Science Programme
