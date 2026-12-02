@@ -87,10 +87,9 @@ The project includes:
 
 Project Links
 
-📂 Complete Capstone Project:(click here)[https://drive.google.com/drive/folders/1hh5RdSMVrH71Sv2-ub0S8I71TfKiXUwy?usp=drive_link]
+📂 Complete Capstone Project:[click here](https://drive.google.com/drive/folders/1hh5RdSMVrH71Sv2-ub0S8I71TfKiXUwy?usp=drive_link)
 
-💻 Live Streamlit Application:
-[Streamlit App Link – Insert Here]
+💻 Live Streamlit Application:[click here](https://daily-sales-etl-app-3mtt-capstone-project-dxuqlvfymh9jsmy5r3s4.streamlit.app/)
 
 Key Learning Outcomes
 
