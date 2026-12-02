@@ -1,6 +1,3 @@
-# 3mtt-Next-Gen-Capstone-Project
-3MTT Data Science Capstone Project on Daily Sales ETL Pipeline, demonstrating exploratory data analysis and machine learning skills
-
 3MTT Data Science Capstone Project
 
 Daily Sales ETL Pipeline
@@ -90,8 +87,7 @@ The project includes:
 
 Project Links
 
-📂 Complete Capstone Project:
-[Google Drive Link – Insert Here]
+📂 Complete Capstone Project:(click here)[https://drive.google.com/drive/folders/1hh5RdSMVrH71Sv2-ub0S8I71TfKiXUwy?usp=drive_link]
 
 💻 Live Streamlit Application:
 [Streamlit App Link – Insert Here]
